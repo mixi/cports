@@ -2749,8 +2749,7 @@ class Subpackage(Package):
 
     def take_devel(self, man="23"):
         for f in (self.parent.destdir / "usr/bin").glob("*-config"):
-            if f.name != "pkg-config":
-                self.take(f"usr/bin/{f.name}")
+            self.take(f"usr/bin/{f.name}")
         self.take("usr/lib/*.a", missing_ok=True)
         # .so files are a bit special
         # we have no mechanism for bypassing errors for the special case,
