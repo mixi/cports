@@ -1,5 +1,5 @@
 type = process
-command = /usr/bin/speakersafetyd -c /usr/share/speakersafetyd/ -b /var/lib/speakersafetyd/blackbox -m 7
+command = /usr/bin/speakersafetyd -c /usr/share/speakersafetyd
 run-as = speakersafetyd
 restart = on-failure
 restart-delay = 1
