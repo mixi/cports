@@ -1,5 +1,5 @@
 pkgname = "triforce"
-pkgver = "0.3.2"
+pkgver = "0.4.0"
 pkgrel = 0
 archs = ["aarch64"]
 build_style = "cargo"
@@ -12,7 +12,7 @@ url = "https://github.com/chadmed/triforce"
 source = (
     f"https://github.com/chadmed/triforce/archive/refs/tags/{pkgver}.tar.gz"
 )
-sha256 = "1d081222d0bfe2c961ac44b368c9f1d2dd9ec0833a35bab87863bac07e9df019"
+sha256 = "c5b777a3c87bda5a88aeab2bd862324b27f49528455ec81c5fd5220c0c7a4861"
 # no tests
 options = ["!check"]
 
