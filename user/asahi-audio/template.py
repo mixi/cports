@@ -1,5 +1,5 @@
 pkgname = "asahi-audio"
-pkgver = "3.4"
+pkgver = "5.0"
 pkgrel = 0
 archs = ["aarch64"]
 build_style = "makefile"
@@ -13,13 +13,9 @@ depends = [
     "wireplumber",
 ]
 pkgdesc = "Asahi Linux userspace audio configuration"
-license = "MIT"
+license = "GPL-2.0-only"
 url = "https://github.com/AsahiLinux/asahi-audio"
 source = f"https://github.com/AsahiLinux/asahi-audio/archive/refs/tags/v{pkgver}.tar.gz"
-sha256 = "b8417e214dfabaf1cadd0e162961e0341b0f1b864d2f865f2b101d7dce0c9eb1"
+sha256 = "e3c0cf3ff4ccfd2d79260cd2d42a6ec992f3fdbf469a6dc0ecade8ade2d0c9ba"
 # no tests
 options = ["!check"]
-
-
-def post_install(self):
-    self.install_license("LICENSE")

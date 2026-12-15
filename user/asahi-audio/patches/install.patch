@@ -1,8 +1,8 @@
 diff --git a/Makefile b/Makefile
-index 8faf6ad..1fb563d 100644
+index 607ddda54c02..ec0f3cace041 100644
 --- a/Makefile
 +++ b/Makefile
-@@ -33,18 +33,18 @@ clean:
+@@ -39,18 +39,18 @@ clean:
  	rm -f firs/*/graph-*.json
  
  core:
@@ -15,7 +15,7 @@ index 8faf6ad..1fb563d 100644
 +	install -dm0755 $(DESTDIR)/$(DATA_DIR)/pipewire/pipewire.conf.d/
 +	install -dm0755 $(DESTDIR)/$(DATA_DIR)/pipewire/pipewire-pulse.conf.d/
  	install -pm0644 conf/wireplumber.conf $(DESTDIR)/$(DATA_DIR)/wireplumber/wireplumber.conf.d/99-asahi.conf
- 	install -pm0644 conf/asahi-limit-volume.lua $(DESTDIR)/$(DATA_DIR)/wireplumber/scripts/device/asahi-limit-volume.lua
+ 	install -pm0644 conf/asahi-lock-volume.lua $(DESTDIR)/$(DATA_DIR)/wireplumber/scripts/device/asahi-lock-volume.lua
  	install -pm0644 conf/pipewire.conf $(DESTDIR)/$(DATA_DIR)/pipewire/pipewire.conf.d/99-asahi.conf
  	install -pm0644 conf/pipewire.conf $(DESTDIR)/$(DATA_DIR)/pipewire/pipewire-pulse.conf.d/99-asahi.conf
 -	install -dDm0755 $(DESTDIR)/$(DATA_DIR)/asahi-audio/
